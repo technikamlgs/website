@@ -1,5 +1,5 @@
 /* Veranstaltungstechnik · Lichtenstern-Gymnasium
-   Zwei kleine Funktionen: Mobiles Menü und Kalender erst nach Klick laden. */
+   Mobiles Menü (ein-/ausklappen). */
 (function () {
   'use strict';
 
@@ -29,19 +29,6 @@
         setOpen(false);
         toggle.focus();
       }
-    });
-  }
-
-  /* ---------- Kalender: erst nach Zustimmung laden ---------- */
-  var consent = document.getElementById('calendar-consent');
-  var loadButton = document.getElementById('calendar-load');
-  var frame = document.getElementById('calendar-frame');
-
-  if (consent && loadButton && frame) {
-    loadButton.addEventListener('click', function () {
-      frame.src = frame.getAttribute('data-src');
-      frame.hidden = false;
-      consent.hidden = true;
     });
   }
 })();

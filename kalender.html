@@ -6,7 +6,10 @@
   <title>Events – Veranstaltungstechnik LGS</title>
   <meta name="description" content="Der Kalender des Technikteams mit allen anstehenden Terminen.">
   <meta name="theme-color" content="#2a4a80">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -15,9 +18,12 @@
 
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="wordmark" href="index.html" aria-label="Veranstaltungstechnik, Lichtenstern-Gymnasium – zur Startseite">
-        <span class="wordmark__line wordmark__line--bold">Veranstaltungstechnik</span>
-        <span class="wordmark__line wordmark__line--regular">Lichtenstern-Gymnasium</span>
+      <a class="brand" href="index.html" aria-label="Veranstaltungstechnik, Lichtenstern-Gymnasium – zur Startseite">
+        <img class="brand__logo" src="assets/img/logo-lichtenstern.png" width="600" height="266" alt="">
+        <span class="wordmark">
+          <span class="wordmark__line wordmark__line--bold">Veranstaltungstechnik</span>
+          <span class="wordmark__line wordmark__line--regular">Lichtenstern-Gymnasium</span>
+        </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menü</button>
       <nav aria-label="Hauptnavigation">
@@ -38,12 +44,7 @@
         <p class="card__lead">Das haben wir auf dem Schirm.</p>
       </div>
       <div class="card__body card__body--light">
-        <div class="consent" id="calendar-consent">
-          <p>Der Kalender wird von Google bereitgestellt. Beim Laden werden Daten an Google übertragen.</p>
-          <button class="button" type="button" id="calendar-load">Kalender laden</button>
-          <a class="consent__alt" href="https://calendar.google.com/calendar/u/0/embed?color=%230b8043&amp;ctz=Europe/Berlin&amp;height=600&amp;mode=AGENDA&amp;src=dGVjaG5pa2FtbGdzQGdtYWlsLmNvbQ&amp;title=Events&amp;wkst=2" target="_blank" rel="noopener">Oder direkt bei Google Kalender öffnen</a>
-        </div>
-        <iframe class="calendar-frame" id="calendar-frame" title="Kalender des Technikteams" data-src="https://calendar.google.com/calendar/u/0/embed?color=%230b8043&amp;ctz=Europe/Berlin&amp;height=600&amp;mode=AGENDA&amp;src=dGVjaG5pa2FtbGdzQGdtYWlsLmNvbQ&amp;title=Events&amp;wkst=2" width="800" height="600" hidden></iframe>
+        <iframe class="calendar-frame" title="Kalender des Technikteams" src="https://calendar.google.com/calendar/u/0/embed?color=%230b8043&amp;ctz=Europe/Berlin&amp;height=600&amp;mode=AGENDA&amp;src=dGVjaG5pa2FtbGdzQGdtYWlsLmNvbQ&amp;title=Events&amp;wkst=2" width="800" height="600" loading="lazy"></iframe>
       </div>
     </article>
   </main>

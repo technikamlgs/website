@@ -5,13 +5,13 @@ Statische Seite aus HTML, CSS und etwas JavaScript. Kein Build-Schritt nötig.
 ```
 index.html          Startseite
 kontakt.html        Kontakt
-kalender.html       Events (Google Kalender, wird erst nach Klick geladen)
+kalender.html       Events (Google Kalender)
 downloads.html      Anleitungen und Formulare
 impressum.html      Platzhalter, bitte ausfüllen
 datenschutz.html    Platzhalter, bitte ausfüllen
 assets/css/style.css   gesamtes Design (Farben oben in :root)
-assets/js/main.js      mobiles Menü, Kalender-Laden
-assets/img/            Schullogo, Favicon
+assets/js/main.js      mobiles Menü
+assets/img/            Schullogo, Favicons
 assets/downloads/      PDFs zum Herunterladen
 ```
 
